@@ -1,0 +1,3 @@
+# No external dependencies required
+# Uses standard library: json, csv, subprocess, os, sys, time, datetime
+# Uses curl command (standard on Unix systems)

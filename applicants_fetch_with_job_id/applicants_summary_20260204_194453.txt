@@ -1,0 +1,635 @@
+Applicant Fetch Summary
+==================================================
+
+Fetch Date: 2026-02-04T19:44:52.635222
+Total Funnels: 208
+Total Applicants: 12136
+
+==================================================
+
+Per Funnel Breakdown:
+
+Funnel ID: 8e141e95-ea24-4f9d-9c9a-de7c4b5f6fa1
+  Applicants: 63
+
+Funnel ID: 2de5938e-0b99-4370-b869-d86a8ed634f5
+  Applicants: 8
+
+Funnel ID: f9992605-beb2-455a-9ae4-265c2356267f
+  Applicants: 30
+
+Funnel ID: 41c36c40-3703-4dba-ae3e-3c138d11c433
+  Applicants: 41
+
+Funnel ID: 052ee591-7948-43d4-846b-c85d0ab7f87d
+  Applicants: 39
+
+Funnel ID: 0de74272-4a30-4fdd-b817-5551a76a88e9
+  Applicants: 29
+
+Funnel ID: 7cb521f3-30a3-4a9c-a5d5-f56c933d7caf
+  Applicants: 75
+
+Funnel ID: e84f63df-33b1-45f1-9e24-4e355288f354
+  Applicants: 10
+
+Funnel ID: 0a3f1d82-dd21-4c4a-8465-9a31f5cc8cdb
+  Applicants: 61
+
+Funnel ID: f95eb6a4-bd1e-4fa9-8760-22090d0163da
+  Applicants: 44
+
+Funnel ID: 6a7954be-4bf6-4276-b21a-2287cc83a696
+  Applicants: 105
+
+Funnel ID: 9596cfd8-a424-4c9a-8782-20d1c33d2a15
+  Applicants: 38
+
+Funnel ID: 104c5ce3-57b3-405d-a07d-c892c4f0a30a
+  Applicants: 152
+
+Funnel ID: 3d25b0bd-2f72-4a4c-aef4-aec3e528d29b
+  Applicants: 34
+
+Funnel ID: 499f9164-4a59-4445-8b71-1c8bcdf835a0
+  Applicants: 121
+
+Funnel ID: 2737a320-e6cc-4cd3-975c-fcf8384dfa21
+  Applicants: 58
+
+Funnel ID: c624f92e-b182-40f9-85a9-43fb91574411
+  Applicants: 4
+
+Funnel ID: 0c9e93f7-ced0-456b-b410-3a4a694775ab
+  Applicants: 31
+
+Funnel ID: 87e51683-c974-4176-97fc-9ae792060e83
+  Applicants: 118
+
+Funnel ID: 0835686e-020d-4b3f-a1b3-832aa8b7ab01
+  Applicants: 11
+
+Funnel ID: aaac8fb2-3600-4c4f-b067-1a56adda00cd
+  Applicants: 20
+
+Funnel ID: d4c664c8-7fca-42ce-932f-ff855c5987f2
+  Applicants: 63
+
+Funnel ID: 7ce3c80b-c72f-4a13-bfc0-7851e6ee5877
+  Applicants: 67
+
+Funnel ID: 860d0708-8a29-4c90-b935-051c2fd35ff1
+  Applicants: 13
+
+Funnel ID: 00869880-52c3-4ab4-8961-67a28f523f3a
+  Applicants: 8
+
+Funnel ID: 30c93ec3-8732-43a8-a740-893cad75bca6
+  Applicants: 23
+
+Funnel ID: d7007952-621b-4fee-8c52-7f146d7e27ea
+  Applicants: 47
+
+Funnel ID: 408eda11-f76d-4f02-8bcf-da3e26cdd8d2
+  Applicants: 35
+
+Funnel ID: a8bb57eb-727a-4eaa-a045-5ca890680e14
+  Applicants: 88
+
+Funnel ID: e17fdef9-a7d6-42aa-bb75-cd55e6534521
+  Applicants: 61
+
+Funnel ID: d99ad7c6-4fd7-47dd-b13f-411ccc6243fa
+  Applicants: 84
+
+Funnel ID: b1dd93cf-0425-495b-8c3f-005d1b03ab16
+  Applicants: 12
+
+Funnel ID: c759a92b-8120-4ae3-aeb0-e0e19715a65e
+  Applicants: 136
+
+Funnel ID: 431e46b9-bf03-4e24-8e45-7e6c3e90b0e8
+  Applicants: 30
+
+Funnel ID: 8039809f-7821-41fb-bfef-fc981bb43dc7
+  Applicants: 34
+
+Funnel ID: 5b1fa375-d237-419d-be89-9de894f60b07
+  Applicants: 168
+
+Funnel ID: 00128ae8-5eaa-474e-b2c3-39c8baf0a39e
+  Applicants: 26
+
+Funnel ID: 8c3b3831-f940-4248-a000-25a46921a7b9
+  Applicants: 27
+
+Funnel ID: 0d1089a7-a620-40c9-9032-1e75c5016ffd
+  Applicants: 91
+
+Funnel ID: 184d9498-c469-4c1b-aa99-94650b042936
+  Applicants: 12
+
+Funnel ID: 41df3410-e209-4b11-8727-19194da397bb
+  Applicants: 638
+
+Funnel ID: ed52e85a-3406-4813-9fd1-953504026465
+  Applicants: 168
+
+Funnel ID: 871acad8-e3d9-4ecb-afab-1fe434721326
+  Applicants: 14
+
+Funnel ID: 23adf4ff-9067-48af-a5be-a1a3e0545831
+  Applicants: 47
+
+Funnel ID: 7454813a-cd61-4c55-b245-10c0880e80a8
+  Applicants: 109
+
+Funnel ID: b183d981-ccc3-48ec-9b38-821c145e7178
+  Applicants: 33
+
+Funnel ID: 799768f3-6501-41ae-9951-43ccd6930b59
+  Applicants: 108
+
+Funnel ID: 100772c8-0410-4f90-8c2c-de2d60ae936c
+  Applicants: 28
+
+Funnel ID: c030ff00-3048-4fb7-8b92-b659788c40f8
+  Applicants: 19
+
+Funnel ID: ab30338a-978a-4163-b765-ac045ed1fcba
+  Applicants: 40
+
+Funnel ID: 7a1a608d-72df-4e31-8e3f-f0f625f70cf9
+  Applicants: 82
+
+Funnel ID: ccf1e366-fbc8-4cf2-8963-c46f1c3fa5be
+  Applicants: 238
+
+Funnel ID: e1d1f944-880b-44eb-b5a6-7928ce8ba7ca
+  Applicants: 18
+
+Funnel ID: b1b5dfbd-af73-4d5f-b6a0-e6bed1a0ddcf
+  Applicants: 70
+
+Funnel ID: 4305dd74-a3c2-4651-95aa-f546aceb2a8b
+  Applicants: 8
+
+Funnel ID: 8b9b7196-8c04-423f-b7a9-ca251ff32c8b
+  Applicants: 35
+
+Funnel ID: 6c13e1aa-bf73-472c-aa40-d80c4739817f
+  Applicants: 4
+
+Funnel ID: 018be725-d778-457c-89ad-59c5df1289f7
+  Applicants: 61
+
+Funnel ID: 8da7a696-9eea-4f43-abcf-c79cf8d5fdc5
+  Applicants: 45
+
+Funnel ID: 1ea0025c-366d-451c-bbaf-2e4cf7bc7359
+  Applicants: 220
+
+Funnel ID: 629d1c2a-3afa-4b57-b915-91eb2bb563e7
+  Applicants: 26
+
+Funnel ID: d431ce41-de23-4c05-b6fd-1d7e512adf52
+  Applicants: 26
+
+Funnel ID: 1759f58c-b285-440a-9ea1-dd67c8329186
+  Applicants: 93
+
+Funnel ID: 0c792bc8-3725-4f17-9c84-ef80ee09deba
+  Applicants: 4
+
+Funnel ID: aa9979c2-861a-4eb3-b48e-aeb78ba8bf93
+  Applicants: 7
+
+Funnel ID: 12727ae5-998e-48d9-86ff-e6f732e40cd3
+  Applicants: 11
+
+Funnel ID: c27321d1-26e1-4483-a612-6729ff0ff57b
+  Applicants: 20
+
+Funnel ID: dc16f876-7fb6-4c6c-afa5-80adb0fc555b
+  Applicants: 80
+
+Funnel ID: 331476b0-b497-4bc4-9b4c-9972b50cb662
+  Applicants: 35
+
+Funnel ID: 8e991707-0fe1-44dc-9fb0-9d2451518df1
+  Applicants: 39
+
+Funnel ID: 2c3d8b2e-68bd-4b4e-92e5-1fdfec3fbf1d
+  Applicants: 20
+
+Funnel ID: abf1f9ff-abbf-4483-9515-b9441480e53f
+  Applicants: 28
+
+Funnel ID: 82448a3c-f459-48af-ba60-36101d96d7ec
+  Applicants: 99
+
+Funnel ID: 74db15e3-1583-46a6-832f-6a58607db31a
+  Applicants: 29
+
+Funnel ID: b3839715-d940-464d-95dc-65f64a87a2e3
+  Applicants: 27
+
+Funnel ID: 7d4a8f4b-b4fe-4d72-ae6d-e5af58618c7a
+  Applicants: 165
+
+Funnel ID: e01778f6-5174-409d-b064-13891698a6f8
+  Applicants: 18
+
+Funnel ID: db9ed8ed-789e-4cfe-a34d-d24c79a36e28
+  Applicants: 115
+
+Funnel ID: 99cf2e44-e23c-44ff-a80f-aaaf526c850c
+  Applicants: 27
+
+Funnel ID: b5072d43-e3a2-4ab0-b5d8-7432973cc21a
+  Applicants: 1
+
+Funnel ID: b22a4ebe-9e01-41ac-a639-587801f1858e
+  Applicants: 27
+
+Funnel ID: d2073a16-1612-4be5-b59f-d0c9ff1cbd7a
+  Applicants: 50
+
+Funnel ID: e4f15a51-89e2-4cfc-8798-c987d89e7365
+  Applicants: 22
+
+Funnel ID: d5a8eeee-00e8-4a4d-992d-9559c9e5f191
+  Applicants: 57
+
+Funnel ID: 434058f3-58b2-4e2d-b2f1-c93dc2860fb2
+  Applicants: 55
+
+Funnel ID: 0eba6af5-8e93-4499-af9b-1f5c77cd0fe7
+  Applicants: 138
+
+Funnel ID: 577fd96e-d128-426a-ae64-7db0715e8b00
+  Applicants: 124
+
+Funnel ID: 970d8d43-09c7-4bd9-a9af-b019e1be531f
+  Applicants: 18
+
+Funnel ID: b265a744-efde-47be-b0a0-8f63319ed9c7
+  Applicants: 21
+
+Funnel ID: ef39e7da-3d82-4800-81a7-f2b6f3882724
+  Applicants: 22
+
+Funnel ID: d8ec9537-0a75-458a-b9a9-d3b2b790f2ee
+  Applicants: 45
+
+Funnel ID: 186c4fa5-4d89-4090-886e-5fab21e49277
+  Applicants: 100
+
+Funnel ID: 15482c39-f147-4ee2-9c95-60fb8acee545
+  Applicants: 60
+
+Funnel ID: e4a05a67-2ed2-47b3-86ae-520c6821ec65
+  Applicants: 36
+
+Funnel ID: 8ad21c9c-3725-4e07-b705-717beb7deeef
+  Applicants: 12
+
+Funnel ID: 2919217b-4f33-46a2-b4f9-fde5d954fd10
+  Applicants: 106
+
+Funnel ID: d3472bc9-e9e2-46c6-a64a-8bc8e4cafce9
+  Applicants: 38
+
+Funnel ID: f5971fa8-63ed-4f94-af3c-49d50d402270
+  Applicants: 67
+
+Funnel ID: 6f231a14-5729-4b5b-a283-8f9bede828dc
+  Applicants: 29
+
+Funnel ID: 51e3f59b-4419-42d7-b9c6-6903aba978d0
+  Applicants: 16
+
+Funnel ID: 4c07fd35-5d4d-4e28-9b6a-f3ed1ebd726d
+  Applicants: 62
+
+Funnel ID: 4483a547-e5e1-4776-a44d-d16a57b2bd60
+  Applicants: 33
+
+Funnel ID: d12610a9-2496-45cf-a1ef-05f7bcc277e2
+  Applicants: 5
+
+Funnel ID: 92adfa5a-f098-4d5a-9da7-5911a2336dbc
+  Applicants: 28
+
+Funnel ID: bb38a8c5-7906-4138-ba21-2c162afa3905
+  Applicants: 83
+
+Funnel ID: f263b3e2-36c0-4be3-8ff6-6ece0d825254
+  Applicants: 2
+
+Funnel ID: 56f847ba-911c-4507-a9ad-b69eeaa73acf
+  Applicants: 97
+
+Funnel ID: 186cb9df-6a04-40b6-876c-91ad5986d04d
+  Applicants: 44
+
+Funnel ID: f0aeb81e-4f84-4493-90d2-59034beddbd5
+  Applicants: 110
+
+Funnel ID: 2ad10b09-c17b-41a7-8c64-e3ec17f85b88
+  Applicants: 12
+
+Funnel ID: 0c0230fa-6f36-4076-9b4c-c844bf3a9bea
+  Applicants: 53
+
+Funnel ID: 3be53d30-301b-40b2-8563-9a9a822f153e
+  Applicants: 13
+
+Funnel ID: 12968282-b30a-44bc-ba5a-c909a41c124b
+  Applicants: 544
+
+Funnel ID: 18863507-180c-43b1-ab29-e42e431e30c8
+  Applicants: 3
+
+Funnel ID: de73e78f-7cd4-45bd-b7c6-863630d57e54
+  Applicants: 94
+
+Funnel ID: 02b3b117-772e-477a-afbf-59a394dff5f2
+  Applicants: 40
+
+Funnel ID: 4468b948-3ea2-4c80-b82d-e4a9df21292c
+  Applicants: 1
+
+Funnel ID: a10620af-d2c5-4385-b87a-ee8c571a3d2a
+  Applicants: 121
+
+Funnel ID: 87662599-7c21-4451-b3ea-cf61c67eee96
+  Applicants: 46
+
+Funnel ID: 7c4260e9-7f86-474c-856e-a09537cebbf8
+  Applicants: 10
+
+Funnel ID: c6ea216c-0d35-4769-ab4e-86e5758b7065
+  Applicants: 12
+
+Funnel ID: ec691328-4279-4a87-8345-e3e4d95b7a43
+  Applicants: 14
+
+Funnel ID: 922c31c5-ec75-4ecf-a397-4678c371260a
+  Applicants: 56
+
+Funnel ID: dfb61c07-0e9f-4ea9-ae9a-c7245a68db2b
+  Applicants: 279
+
+Funnel ID: c16a39b2-cca2-4edc-8e3b-8f3f2c4a2059
+  Applicants: 6
+
+Funnel ID: f1e87d7f-8602-4b38-93c6-c26a20ed2938
+  Applicants: 75
+
+Funnel ID: 8a2dba21-005f-4af0-9687-35705081de2c
+  Applicants: 34
+
+Funnel ID: 96c5a0a2-0bf8-4ab7-9926-aece77bd0ae3
+  Applicants: 14
+
+Funnel ID: 64ec9ce1-3e7c-46d5-85c4-aa6397cfcb1d
+  Applicants: 19
+
+Funnel ID: 363ae002-f9eb-4756-8b94-096b2ce66306
+  Applicants: 38
+
+Funnel ID: 989c7c13-cf11-4a5f-91c0-78cfa6ec4522
+  Applicants: 17
+
+Funnel ID: ec61313b-2349-422b-9acd-9b2ab4048316
+  Applicants: 30
+
+Funnel ID: 084663ed-eeb8-4521-b5b4-8cf6ba0adf5b
+  Applicants: 14
+
+Funnel ID: 1c34417e-c86e-4725-99e1-8d5a6aed942c
+  Applicants: 62
+
+Funnel ID: 7668691f-9ab3-47bb-bb68-4407561f5558
+  Applicants: 9
+
+Funnel ID: 3e5d0c62-08b0-490b-b254-614548fcb740
+  Applicants: 20
+
+Funnel ID: e2157a24-fa20-45ff-936a-c078f205b519
+  Applicants: 30
+
+Funnel ID: 5726e251-f929-41cb-b1ce-6536b7dca32c
+  Applicants: 17
+
+Funnel ID: 3d11532b-e871-4291-a322-cdc8156ff949
+  Applicants: 43
+
+Funnel ID: 345873c3-108f-4ef4-b873-2fff5cf8c6ae
+  Applicants: 60
+
+Funnel ID: df599933-3c76-45ad-b766-d622d6b0ac23
+  Applicants: 55
+
+Funnel ID: 210f3d1a-f549-4a41-982d-7e637c006429
+  Applicants: 17
+
+Funnel ID: 78794b03-849f-4601-a7f0-d8f867dd2a13
+  Applicants: 34
+
+Funnel ID: 56fb3d8d-ce87-4d8b-9021-98ecd8efc4d3
+  Applicants: 12
+
+Funnel ID: 133fe530-cdfe-4549-8a92-4b9332eabdfb
+  Applicants: 12
+
+Funnel ID: c906bf42-5920-4b84-a00e-82e85df11d06
+  Applicants: 1
+
+Funnel ID: 26913fbb-402b-429e-90f6-ad142b1ad8be
+  Applicants: 58
+
+Funnel ID: c60577c5-b045-47f0-8e4d-f8be4508c145
+  Applicants: 16
+
+Funnel ID: 5399d045-4aeb-4b3d-a825-c643c56f6c86
+  Applicants: 24
+
+Funnel ID: f703926a-ebe1-4f37-8ab8-7abf92cdeb3b
+  Applicants: 109
+
+Funnel ID: 88ace31c-91ee-496e-b961-47e7c2454310
+  Applicants: 38
+
+Funnel ID: ab274431-ac19-4c39-8af6-1101c8899eb2
+  Applicants: 13
+
+Funnel ID: 29d97324-3e06-472f-9259-1a1c37573a95
+  Applicants: 16
+
+Funnel ID: 429f3f02-c96b-44c1-abba-94d72a552ec3
+  Applicants: 20
+
+Funnel ID: 9c8868ec-a59b-40b8-aef2-d4d91e08d95d
+  Applicants: 331
+
+Funnel ID: bf5288a4-9709-40df-babb-9338a1549f40
+  Applicants: 7
+
+Funnel ID: 5d670f10-3d65-4e80-be44-25840791a23d
+  Applicants: 224
+
+Funnel ID: 1a5581ba-e01d-4a04-ad05-35377d65b7d0
+  Applicants: 74
+
+Funnel ID: 444966d3-7c2d-4dd5-aa01-a02489e25f6a
+  Applicants: 50
+
+Funnel ID: 3fe36fa6-1dc5-41d8-a109-f763bed17c68
+  Applicants: 22
+
+Funnel ID: 9ccaf861-f9f4-4455-b451-5542de537cd7
+  Applicants: 233
+
+Funnel ID: 3f7d0832-fb3c-4708-9ad7-f062f4d68791
+  Applicants: 81
+
+Funnel ID: 27f3054f-bc80-4667-bee8-ba682ee43cb7
+  Applicants: 418
+
+Funnel ID: 8ba96164-4486-4411-9961-261f2fa69ecf
+  Applicants: 56
+
+Funnel ID: 5f0e7e14-894f-48bc-a364-83fc27228daf
+  Applicants: 35
+
+Funnel ID: 7f239ba9-f7cc-4464-8da5-5456e05cf1c4
+  Applicants: 44
+
+Funnel ID: 67808cdf-eafd-4e40-8bea-c21bf74994d6
+  Applicants: 146
+
+Funnel ID: ce8a0a9a-fb6a-4173-950e-606fb5a3a5c6
+  Applicants: 42
+
+Funnel ID: 92f616ef-7272-4edf-b57a-a51b3b8d01b7
+  Applicants: 36
+
+Funnel ID: 80ddeee6-6b38-47ca-99d3-ef633aafc8b5
+  Applicants: 86
+
+Funnel ID: fcfd7903-4801-4270-afee-b81db0c3bfce
+  Applicants: 57
+
+Funnel ID: bb11ce15-a194-4b88-9809-e5d4a9040879
+  Applicants: 21
+
+Funnel ID: 8030f679-57f3-48f7-a99e-5f383b84f3fd
+  Applicants: 24
+
+Funnel ID: c5d9c584-0e1d-47b4-9b3e-14bfe4807207
+  Applicants: 25
+
+Funnel ID: ba038e83-9aff-46f9-ba1e-50932bb928ea
+  Applicants: 27
+
+Funnel ID: 78a12e39-cf86-4e37-a543-498e74ce2173
+  Applicants: 9
+
+Funnel ID: 989a4338-7fb0-49ed-b235-07d5fd55b513
+  Applicants: 2
+
+Funnel ID: 29b37ae7-94d8-4283-a337-32c764445312
+  Applicants: 7
+
+Funnel ID: 0f61c94c-a425-4a75-baf8-0ed1e1216966
+  Applicants: 16
+
+Funnel ID: 7e074ba7-3555-409e-9d0d-44a70a321753
+  Applicants: 32
+
+Funnel ID: 2d8b32c7-9939-4d4b-8180-02ce8ea37648
+  Applicants: 152
+
+Funnel ID: a07d3356-3793-4a2b-aa0d-6cd878f511ed
+  Applicants: 29
+
+Funnel ID: 3eff0a95-f0b2-4325-a24d-920289bf3a3c
+  Applicants: 15
+
+Funnel ID: 44d92cf9-6917-4d64-858b-cdab95dda9fc
+  Applicants: 77
+
+Funnel ID: 5a84cd43-026e-4ca7-a41f-c43221f5535c
+  Applicants: 90
+
+Funnel ID: 1e9b2684-35eb-40d2-9158-ed6725176b37
+  Applicants: 61
+
+Funnel ID: 1ddd981c-30b0-4e16-a4fb-e0120be6cfbd
+  Applicants: 12
+
+Funnel ID: 46ac22cf-53a1-4a92-be9e-115a61cb32ff
+  Applicants: 4
+
+Funnel ID: 11b7c935-9177-47e3-ad45-fa822c6e117d
+  Applicants: 34
+
+Funnel ID: 1d906594-b727-47f1-a955-266a4ea762ae
+  Applicants: 106
+
+Funnel ID: d9eabf1d-239d-4016-b1a8-5efd0032d85b
+  Applicants: 18
+
+Funnel ID: 4434e8f0-ee87-492e-ada4-a15863e50a60
+  Applicants: 13
+
+Funnel ID: 9ad6a5f2-ebc0-47ea-a546-8bf45155404b
+  Applicants: 95
+
+Funnel ID: 69ae152e-2044-4f6f-9e42-71e3edb1c888
+  Applicants: 18
+
+Funnel ID: c90bafa1-17c2-4570-a4fb-8762efa9e675
+  Applicants: 35
+
+Funnel ID: 21d95760-e40d-4e80-a0b1-e961840fb4c4
+  Applicants: 8
+
+Funnel ID: 413acdac-2a46-4ac8-a3c2-b31cf8f89b15
+  Applicants: 25
+
+Funnel ID: c66fbc04-48f6-43c3-8e3c-132edd1d204a
+  Applicants: 12
+
+Funnel ID: c670bf95-864a-4b0b-8d61-8a297023cd2e
+  Applicants: 1
+
+Funnel ID: 7be7686d-7cdb-4cae-a93c-3429656fb7e2
+  Applicants: 17
+
+Funnel ID: e579ef0d-65a1-4a03-92e0-9ce44fa1b0a5
+  Applicants: 55
+
+Funnel ID: 993abdf0-ddfe-4dfd-a228-be8b0c7ce30d
+  Applicants: 60
+
+Funnel ID: 80966cdf-e86a-41b9-a34b-f885caa127c9
+  Applicants: 123
+
+Funnel ID: aa7dd16c-3da3-482d-8008-b3c51e1c09eb
+  Applicants: 44
+
+Funnel ID: 8df1c186-c19e-4a93-b011-4658d89f6779
+  Applicants: 7
+
+Funnel ID: 1e1d91a3-5ec8-4aec-89a1-17cf4d24178d
+  Applicants: 161
+
+Funnel ID: 1ef15fa1-236b-4f7f-a811-c231fbd0542f
+  Applicants: 40
+
+Funnel ID: 35cf8b49-9472-4e7a-97bf-98c42b812bd3
+  Applicants: 29
+

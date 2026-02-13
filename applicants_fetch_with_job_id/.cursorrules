@@ -1,0 +1,218 @@
+# Funnel Applicants Fetch Tool - Cursor Rules
+
+## Overview
+This folder contains a tool for fetching all applicants for multiple funnel IDs from the Fountain API. It processes funnel IDs from a CSV file, fetches all applicants for each funnel, extracts source information recursively, and generates comprehensive output files.
+
+## Key Files
+
+### Main Script
+- `fetch_applicants.py` ⭐ **MAIN SCRIPT** - Fetches applicants by funnel ID
+  - Reads funnel IDs from CSV file (`tcc_jobid.csv`)
+  - Fetches all applicants for each funnel ID (with pagination)
+  - Recursive source extraction (same pattern as `funnel_data_fetch`)
+  - Fetches stage history per applicant via `GET /api/v2/applicants/{id}/transitions`
+  - Progress tracking and resumption capability
+  - Generates JSON, two CSVs (with source + stage history), and summary files
+
+### Input/Output Files
+- `tcc_jobid.csv` - Input file with funnel IDs (column: "Req ID")
+- `applicants_results_YYYYMMDD_HHMMSS.json` - Complete results with all applicant data including extracted source
+- `applicants_with_source_YYYYMMDD_HHMMSS.csv` - CSV with one row per applicant (key fields + source)
+- `applicants_with_stage_history_YYYYMMDD_HHMMSS.csv` - CSV with **one row per applicant per stage** (stage history from transitions API)
+- `applicants_summary_YYYYMMDD_HHMMSS.txt` - Summary of counts per funnel
+- `fetch_progress.json` - Progress tracking (auto-generated, auto-removed on completion)
+
+### Documentation
+- `README.md` - Complete documentation
+- `requirements.txt` - Dependencies (none required - uses standard library)
+
+## API Configuration
+
+### Fountain API
+- Base URL: `https://us-3.fountain.com/api/v2/applicants`
+- Applicants by funnel: `GET /api/v2/applicants?funnel_id={funnel_id}&page={page}&per_page={per_page}`
+- Applicant by ID (optional): `GET /api/v2/applicants/{id}?funnel_id={funnel_id}`
+- Stage history: `GET /api/v2/applicants/{id}/transitions` (pagination via `next`/`next_url`; response may use `transitions`, `data`, or `results`; stage name in `stage_title`)
+- Default `per_page`: 1000 (fetches more applicants per request, reducing API calls)
+- Authentication: `X-ACCESS-TOKEN` header + Cookie
+- Uses `curl` with `--insecure` flag to bypass SSL issues
+
+### API Credentials
+Configured in script (lines 22-25):
+```python
+API_BASE_URL = "https://us-3.fountain.com/api/v2/applicants"
+ACCESS_TOKEN = "jefx-Harxm4OdPHShiAYIw"
+COOKIE = "..."
+```
+
+## Source Extraction
+
+### Field Names Searched
+The script recursively searches for source in these field names:
+- `utm_source` (primary)
+- `source`
+- `utmSource`
+- `Source`
+- `UTM_SOURCE`
+- `utm-source`
+- `referral_source`
+- And any key containing: 'utm', 'source', 'referral', 'origin', 'channel', 'traffic'
+
+### Extraction Logic
+- Recursively searches nested objects (up to 3 levels deep)
+- Handles arrays and dictionaries
+- Returns first match found
+- Searches in `data` field first, then entire object
+- Based on the same implementation as `funnel_data_fetch` tools
+
+### Example API Response
+```json
+{
+  "data": {
+    "utm_source": "joveo-Indeed",
+    "int_date": "2026-01-19"
+  }
+}
+```
+
+## CSV Output Format
+
+Columns in `applicants_with_source_YYYYMMDD_HHMMSS.csv` (one row per applicant):
+- `Funnel ID`, `Applicant ID`, `Name`, `Email`, `Funnel`, `Stage`, `Created At`, `Updated At`, `Source`
+
+Columns in `applicants_with_stage_history_YYYYMMDD_HHMMSS.csv` (one row per applicant per stage):
+- `Funnel ID`, `Applicant ID`, `Name`, `Email`, `Funnel`, `Stage ID`, `Stage Name`, `Stage Created At`, `Applied At`, `Source`, `Applicant Created At`, `Applicant Updated At`
+- Stage rows come from `GET /api/v2/applicants/{id}/transitions`; if transitions fail or are empty, one row uses current stage from applicant
+
+## Usage Patterns
+
+### Basic Usage
+```bash
+cd funnel_applicants_fetch
+python3 fetch_applicants.py
+```
+
+### Resume After Interruption
+If the script times out or is interrupted:
+```bash
+# Just run again - it will automatically resume
+python3 fetch_applicants.py
+```
+
+### Start Fresh
+To start over from the beginning:
+```bash
+rm fetch_progress.json
+python3 fetch_applicants.py
+```
+
+## Input File Format
+
+### CSV Format (tcc_jobid.csv)
+```csv
+Req ID
+306b0a58-3e40-4bf2-8d1e-7071d339b03c
+a2da772b-188a-47ac-bd78-c9e9d7e200a5
+...
+```
+
+- Header row: "Req ID"
+- One funnel ID per row
+- Funnel IDs are UUIDs
+
+## Performance
+
+### Processing
+- **Batch Processing**: Processes one funnel ID at a time
+- **Per Page**: 1000 applicants per API request (reduces number of requests needed)
+- **Request Delay**: 0.2 seconds between API requests
+- **Funnel Delay**: 0.1 seconds between processing different funnel IDs
+- **Retry Logic**: Up to 3 retries with 5-second delay
+- **Pagination**: Automatically handles pagination (1000 applicants per page)
+
+### Progress Tracking
+- Progress saved to `fetch_progress.json` after each funnel
+- Can resume if interrupted (timeout, Ctrl+C, etc.)
+- Automatically skips already processed funnel IDs
+- Progress file auto-removed on successful completion
+
+## Key Functions
+
+### `fetch_applicants.py`
+- `find_source_recursive()` - Recursively searches for source in nested structures
+- `extract_source()` - Extracts source from applicant data
+- `fetch_applicants_page()` - Fetches a single page of applicants using curl
+- `fetch_all_applicants()` - Fetches all applicants with pagination handling
+- `fetch_applicant_transitions()` - Fetches stage history via GET applicants/{id}/transitions (with pagination)
+- `parse_transition_stage()` - Extracts stage_id, stage_name, stage_created_at from transition (aligns with fountain_upsert mapping)
+- `load_progress()` / `save_progress()` - Progress tracking and resumption
+- `read_funnel_ids()` - Reads funnel IDs from CSV file
+
+## Error Handling
+
+- **API Errors**: Logged and processing continues
+- **Network Errors**: Automatic retry (up to 3 times)
+- **Invalid Data**: Skipped with error message
+- **Missing Fields**: Handled gracefully with empty values
+- **Keyboard Interrupt**: Gracefully saves progress before exiting
+- **Timeout**: Progress saved, can resume by running again
+
+## Common Issues
+
+- **"SSL Certificate Error"**: Script uses `curl` with `--insecure` flag (already handled)
+- **"Source column is empty"**: Some applicants may not have source data in API
+- **"Script times out"**: Progress is saved automatically - just run again to resume
+- **"Progress not resuming"**: Delete `fetch_progress.json` to start fresh
+- **"No applicants found"**: Check if funnel IDs are correct and have applicants
+
+## Important Notes
+
+1. **Source Extraction**: Recursively searches nested JSON structures (same as `funnel_data_fetch`)
+2. **File Paths**: Script uses relative paths (work from script directory)
+3. **Progress**: Can be resumed if interrupted - no data loss
+4. **Rate Limiting**: Built-in delays to avoid API overload
+5. **Error Handling**: Continues processing on individual failures
+6. **Pagination**: Automatically handles multiple pages of results
+7. **No Duplicates**: Each funnel ID is processed exactly once
+
+## Code Structure
+
+### `fetch_applicants.py` Flow
+1. Load progress from previous run (if exists)
+2. Read funnel IDs from CSV file
+3. Filter out already processed funnel IDs
+4. For each remaining funnel ID:
+   - Fetch all applicants (with pagination)
+   - Extract source for each applicant
+   - Save progress after each funnel
+5. Generate output files (JSON, CSV, summary)
+6. Clean up progress file on completion
+
+## Environment
+
+- Python 3.6+
+- Network access to Fountain API
+- Uses `curl` command (standard on Unix systems)
+- No additional Python packages required (uses standard library)
+
+## Related Tools
+
+- **funnel_data_fetch/**: Tool for fetching individual applicants by ID
+- **fountain_upsert/**: Tool for upserting data to PostgreSQL database
+- See parent directory for other Fountain API tools
+
+## Verification
+
+After running, verify:
+- Each funnel ID appears exactly once in results structure
+- All input funnel IDs were processed
+- CSV has correct number of rows (one per applicant)
+- Source extraction worked correctly
+
+## Output Files Summary
+
+- **JSON**: Complete data with all applicant details and extracted sources
+- **CSV (with source)**: One row per applicant, formatted for analysis
+- **CSV (stage history)**: One row per applicant per stage (applicant × stage), from transitions API
+- **Summary**: Quick overview of applicant counts per funnel
+- **Progress**: Auto-generated during processing, auto-removed on completion
